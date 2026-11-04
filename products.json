@@ -1722,11 +1722,11 @@
       {
         "sn": "C02630WCQ6L8",
         "color": "Silver",
-        "status": "Ready",
-        "saleType": "",
-        "hasWarranty": false,
-        "soldDate": "",
-        "warrantyEndDate": "",
+        "status": "Sold",
+        "saleType": "retail",
+        "hasWarranty": true,
+        "soldDate": "2026-11-04",
+        "warrantyEndDate": "2026-12-04",
         "cycleCount": "",
         "salePrice": 11500000,
         "consignment": null
