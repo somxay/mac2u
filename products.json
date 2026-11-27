@@ -1632,58 +1632,6 @@
     "soldDate": ""
   },
   {
-    "id": "222735",
-    "title": "Air 2020 M1",
-    "category": "Macbook",
-    "priceLAK": 11500000,
-    "wholesalePriceLAK": 10500000,
-    "priceTHB": 0,
-    "ram": "8",
-    "ssd": "500",
-    "year": "2020",
-    "yearFrom": "",
-    "yearTo": "",
-    "djSn": "",
-    "djCondition": "",
-    "programYear": "",
-    "softwareOs": "",
-    "softwareLifetime": "",
-    "softwareDesc": "",
-    "keyboard": "TH",
-    "color": "Silver",
-    "cpu": "Apple M1",
-    "battery": "238",
-    "screenSize": "13.3 ນິ້ວ",
-    "images": [
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937246335_0_144.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937256436_1_873.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937261671_2_697.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937266300_3_773.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937271831_4_84.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937277401_5_18.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937282993_6_269.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1786937288774_7_403.jpg",
-      "https://cdn.jsdelivr.net/gh/somxay/mac2u@main/images/1788578433753_0_694.jpg"
-    ],
-    "units": [
-      {
-        "sn": "C02630WCQ6L8",
-        "color": "Silver",
-        "status": "Sold",
-        "saleType": "retail",
-        "hasWarranty": true,
-        "soldDate": "2026-11-04",
-        "warrantyEndDate": "2026-12-04",
-        "cycleCount": "",
-        "salePrice": 11500000,
-        "consignment": null
-      }
-    ],
-    "whatsapp": "22258416",
-    "status": "Ready",
-    "soldDate": ""
-  },
-  {
     "id": "196158",
     "title": "FL Studio 2026 ເຊັບງານ/ລົບສຽງຄົນຮ້ອງ-ສຽງເພງໄດ້",
     "category": "Software",
